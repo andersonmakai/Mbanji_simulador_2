@@ -1,0 +1,34 @@
+
+:root{--bg:#0b1220;--gold:#c7a008;--muted:#9ca3af}
+*{box-sizing:border-box}html,body,#root{height:100%}body{margin:0;font-family:Inter, Arial;background:#f3f4f6;color:#0b1220}
+.app-shell{display:flex;min-height:100vh}
+.mobile-topbar{display:none;align-items:center;gap:12px;padding:10px;background:var(--bg);color:var(--gold)}
+.hamb{background:transparent;border:none;color:var(--gold);font-size:20px}
+.sidebar{width:240px;background:var(--bg);color:var(--gold);padding:18px;flex-shrink:0;position:sticky;top:0;height:100vh}
+.brand-large{font-weight:800;margin-bottom:12px}
+.nav{display:flex;flex-direction:column;gap:8px}
+.nav-btn{background:transparent;border:1px solid rgba(255,255,255,0.03);color:var(--gold);padding:10px 12px;border-radius:8px;text-align:left;cursor:pointer}
+.main-content{flex:1;padding:20px}
+.page h2{margin-top:0}
+.cards{display:flex;gap:12px;margin-top:12px}
+.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+
+/* Simulator */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:980px}
+.grid input{padding:10px;border-radius:8px;border:1px solid #e5e7eb}
+.grid label{font-weight:600}
+.full{grid-column:1 / -1}
+.btn{background:linear-gradient(180deg,var(--gold),#e0b018);border:none;padding:10px 12px;border-radius:8px;cursor:pointer;font-weight:700}
+.results{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px;max-width:980px}
+.result-card{background:#fff;padding:12px;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+.big{font-size:18px;font-weight:800}
+.ok{color:#166534}
+.no{color:#b91c1c}
+
+/* info tooltip */
+.info-inline{position:relative;display:inline-block}
+.info-btn{background:transparent;border:1px solid rgba(0,0,0,0.08);border-radius:50%;width:22px;height:22px;line-height:18px;text-align:center;cursor:pointer;margin-left:6px}
+.info-bubble{position:absolute;left:24px;top:0;background:#fff;color:#111;padding:8px;border-radius:8px;box-shadow:0 8px 24px rgba(2,6,23,0.12);z-index:30;min-width:180px}
+
+/* responsive */
+@media(max-width:900px){.mobile-topbar{display:flex}.sidebar{position:fixed;left:0;top:0;bottom:0;transform:translateX(-110%);transition:transform .18s;z-index:60}.sidebar.open{transform:translateX(0)}.main-content{padding:12px}.grid{grid-template-columns:1fr}.results{grid-template-columns:1fr}}
